@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MediatorTask/MediatorTask.csproj" />
+  <Project Path="MediatorTaskUnitTests/MediatorTaskUnitTests.csproj" Id="63416b05-f7cd-4690-987f-e9a2ae692ad6" />
+</Solution>
